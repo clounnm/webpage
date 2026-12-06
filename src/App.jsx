@@ -32,12 +32,12 @@ function Main() {
   return (
     <div className="flex w-screen h-auto justify-center items-center metallic">
       <div className="w-auto h-auto">
-        <img className=" w-screen max-w-2xl" src="/img6.jpg" />
-        <img className=" w-screen max-w-2xl" src="/img2.jpg" />
-        <img className=" w-screen max-w-2xl" src="/img3.jpg" />
-        <img className=" w-screen max-w-2xl" src="/img4.jpg" />
-        <img className=" w-screen max-w-2xl" src="/img5.jpg" />
-        <img className=" w-screen max-w-2xl" src="/img1.jpg" />
+        <img className=" w-screen max-w-2xl" src="./img6.jpg" />
+        <img className=" w-screen max-w-2xl" src="./img2.jpg" />
+        <img className=" w-screen max-w-2xl" src="./img3.jpg" />
+        <img className=" w-screen max-w-2xl" src="./img4.jpg" />
+        <img className=" w-screen max-w-2xl" src="./img5.jpg" />
+        <img className=" w-screen max-w-2xl" src="./img1.jpg" />
       </div>
     </div>
   );
