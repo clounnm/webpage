@@ -1,0 +1,9 @@
+* {
+  font-family: Courier, monospace;
+}
+.metallic {
+  background: linear-gradient(to bottom, #bcc6cc, #eee, #bcc6cc);
+}
+.bluegr {
+  background: linear-gradient(to bottom, #a2d2ff, #8ecae6, #0096c7);
+}
